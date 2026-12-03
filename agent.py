@@ -12,7 +12,7 @@ INSTRUCTIONS = os.getenv("INSTRUCTIONS", "m1_generic")
 MODEL_SETTINGS = {
     "model_name": "gpt-realtime-2.1",
     "voice": "ash",
-    "turn_detection": {"type": "semantic_vad", "interrupt_response": True},
+    "turn_detection": {"type": "semantic_vad", "eagerness": "low", "interrupt_response": True},
 }
 
 
