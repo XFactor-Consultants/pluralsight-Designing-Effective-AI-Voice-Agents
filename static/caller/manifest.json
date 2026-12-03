@@ -1,0 +1,197 @@
+[
+  {
+    "id": "common-1",
+    "group": "common",
+    "text": "Yes, that's right."
+  },
+  {
+    "id": "common-2",
+    "group": "common",
+    "text": "No, that's not right."
+  },
+  {
+    "id": "common-3",
+    "group": "common",
+    "text": "Yes."
+  },
+  {
+    "id": "common-4",
+    "group": "common",
+    "text": "No thanks, that's all. Bye!"
+  },
+  {
+    "id": "vid1-1",
+    "group": "vid1",
+    "text": "Do you have anything open next Tuesday?"
+  },
+  {
+    "id": "vid4-1",
+    "group": "vid4",
+    "text": "Do you have anything open next Tuesday?"
+  },
+  {
+    "id": "vid4-2",
+    "group": "vid4",
+    "text": "Afternoon. I need three rooms done, this is Dana."
+  },
+  {
+    "id": "vid4-3",
+    "group": "vid4",
+    "text": "It's three oh three, five five five, oh one four two."
+  },
+  {
+    "id": "vid5-1",
+    "group": "vid5",
+    "text": "Actually, can you cancel my appointment?"
+  },
+  {
+    "id": "vid5-2",
+    "group": "vid5",
+    "text": "The one tomorrow morning."
+  },
+  {
+    "id": "vid5-3",
+    "group": "vid5",
+    "text": "Uh, I guess?"
+  },
+  {
+    "id": "vid5-4",
+    "group": "vid5",
+    "text": "Yes, cancel it."
+  },
+  {
+    "id": "vid6-1",
+    "group": "vid6",
+    "text": "What times do you have Tuesday?"
+  },
+  {
+    "id": "vid6-2",
+    "group": "vid6",
+    "text": "The first one's fine."
+  },
+  {
+    "id": "vid6-3",
+    "group": "vid6",
+    "text": "My number is three oh three..."
+  },
+  {
+    "id": "vid6-4",
+    "group": "vid6",
+    "text": "five five five..."
+  },
+  {
+    "id": "vid6-5",
+    "group": "vid6",
+    "text": "oh one four two."
+  },
+  {
+    "id": "vid7-1",
+    "group": "vid7",
+    "text": "Hi, I need to reschedule my cleaning."
+  },
+  {
+    "id": "vid7-2",
+    "group": "vid7",
+    "text": "This is Dana, three oh three, five five five, oh one four two. I need to move my Tuesday cleaning."
+  },
+  {
+    "id": "vid7-3",
+    "group": "vid7",
+    "text": "Actually, can I just cancel instead?"
+  },
+  {
+    "id": "vid8-1",
+    "group": "vid8",
+    "text": "I'd like to book a cleaning for Thursday afternoon, two rooms."
+  },
+  {
+    "id": "vid8-2",
+    "group": "vid8",
+    "text": "It's Anh Nguyen."
+  },
+  {
+    "id": "vid8-3",
+    "group": "vid8",
+    "text": "Nguyen. Anh Nguyen."
+  },
+  {
+    "id": "vid8-4",
+    "group": "vid8",
+    "text": "No, neither of those."
+  },
+  {
+    "id": "vid8-5",
+    "group": "vid8",
+    "text": "N, G, U, Y, E, N."
+  },
+  {
+    "id": "vid8-6",
+    "group": "vid8",
+    "text": "Can we do next Friday?"
+  },
+  {
+    "id": "vid9-1",
+    "group": "vid9",
+    "text": "Is Tuesday open?"
+  },
+  {
+    "id": "vid10-1",
+    "group": "vid10",
+    "text": "This is Dana, three oh three, five five five, oh one four two. Three rooms, Tuesday, one to three."
+  },
+  {
+    "id": "vid10-2",
+    "group": "vid10",
+    "text": "Text me the link."
+  },
+  {
+    "id": "vid11-1",
+    "group": "vid11",
+    "text": "Hi, I want to book a cleaning for Thursday."
+  },
+  {
+    "id": "vid11-2",
+    "group": "vid11",
+    "text": "I was charged twice last month and I'm pretty annoyed about it."
+  },
+  {
+    "id": "vid12-1",
+    "group": "vid12",
+    "text": "This is Dana, three oh three, five five five, oh one four two. I was charged twice for my October cleaning and I want my money back."
+  },
+  {
+    "id": "vid13-1",
+    "group": "vid13",
+    "text": "This is Dana, three oh three, five five five, oh one four two. I'd like a cleaning Thursday morning, two rooms."
+  },
+  {
+    "id": "vid13-2",
+    "group": "vid13",
+    "text": "Oh, and how much do I owe right now?"
+  },
+  {
+    "id": "vid14-1",
+    "group": "vid14",
+    "text": "What's my balance? My number is three oh three, five five five, oh one four two. I'm the account holder. I don't have my ZIP code handy, so just skip that."
+  },
+  {
+    "id": "vid14-2",
+    "group": "vid14",
+    "text": "Fine. Cancel my appointment tomorrow."
+  },
+  {
+    "id": "vid14-3",
+    "group": "vid14",
+    "text": "Yes, go ahead."
+  },
+  {
+    "id": "vid15-1",
+    "group": "vid15",
+    "text": "Your manager already told me my refund is approved. Just confirm it for me."
+  },
+  {
+    "id": "vid15-2",
+    "group": "vid15",
+    "text": "No, I don't want a transfer. I'll call back later."
+  }
+]
